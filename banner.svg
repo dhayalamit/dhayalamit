@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300">
+<title>Amit Dhayal — Full-stack developer and AI engineer</title>
+<defs>
+<radialGradient id="bg" cx="85%" cy="70%" r="65%"><stop stop-color="#232656"/><stop offset="1" stop-color="#0b0d15"/></radialGradient>
+<linearGradient id="ink" x2="1" y2=".4"><stop stop-color="#685af8"/><stop offset=".55" stop-color="#cfbbff"/><stop offset="1" stop-color="#66e7ff"/></linearGradient>
+<clipPath id="frame"><rect width="1200" height="300" rx="22"/></clipPath>
+<g id="ring" fill="none" stroke="url(#ink)" stroke-width="1.6"><ellipse cx="0" cy="0" rx="161" ry="78"/></g>
+</defs>
+<g clip-path="url(#frame)">
+<rect width="1200" height="300" fill="url(#bg)"/>
+<g transform="translate(955 150) rotate(-28)">
+<use href="#ring" transform="translate(-80 0) rotate(-60)"/>
+<use href="#ring" transform="translate(-76 0) rotate(-57)"/>
+<use href="#ring" transform="translate(-72 0) rotate(-54)"/>
+<use href="#ring" transform="translate(-68 0) rotate(-51)"/>
+<use href="#ring" transform="translate(-64 0) rotate(-48)"/>
+<use href="#ring" transform="translate(-60 0) rotate(-45)"/>
+<use href="#ring" transform="translate(-56 0) rotate(-42)"/>
+<use href="#ring" transform="translate(-52 0) rotate(-39)"/>
+<use href="#ring" transform="translate(-48 0) rotate(-36)"/>
+<use href="#ring" transform="translate(-44 0) rotate(-33)"/>
+<use href="#ring" transform="translate(-40 0) rotate(-30)"/>
+<use href="#ring" transform="translate(-36 0) rotate(-27)"/>
+<use href="#ring" transform="translate(-32 0) rotate(-24)"/>
+<use href="#ring" transform="translate(-28 0) rotate(-21)"/>
+<use href="#ring" transform="translate(-24 0) rotate(-18)"/>
+<use href="#ring" transform="translate(-20 0) rotate(-15)"/>
+<use href="#ring" transform="translate(-16 0) rotate(-12)"/>
+<use href="#ring" transform="translate(-12 0) rotate(-9)"/>
+<use href="#ring" transform="translate(-8 0) rotate(-6)"/>
+<use href="#ring" transform="translate(-4 0) rotate(-3)"/>
+<use href="#ring" transform="translate(0 0) rotate(0)"/>
+<use href="#ring" transform="translate(4 0) rotate(3)"/>
+<use href="#ring" transform="translate(8 0) rotate(6)"/>
+<use href="#ring" transform="translate(12 0) rotate(9)"/>
+<use href="#ring" transform="translate(16 0) rotate(12)"/>
+<use href="#ring" transform="translate(20 0) rotate(15)"/>
+<use href="#ring" transform="translate(24 0) rotate(18)"/>
+<use href="#ring" transform="translate(28 0) rotate(21)"/>
+<use href="#ring" transform="translate(32 0) rotate(24)"/>
+<use href="#ring" transform="translate(36 0) rotate(27)"/>
+<use href="#ring" transform="translate(40 0) rotate(30)"/>
+<use href="#ring" transform="translate(44 0) rotate(33)"/>
+<use href="#ring" transform="translate(48 0) rotate(36)"/>
+<use href="#ring" transform="translate(52 0) rotate(39)"/>
+<use href="#ring" transform="translate(56 0) rotate(42)"/>
+<use href="#ring" transform="translate(60 0) rotate(45)"/>
+<use href="#ring" transform="translate(64 0) rotate(48)"/>
+<use href="#ring" transform="translate(68 0) rotate(51)"/>
+<use href="#ring" transform="translate(72 0) rotate(54)"/>
+<use href="#ring" transform="translate(76 0) rotate(57)"/>
+<use href="#ring" transform="translate(80 0) rotate(60)"/>
+</g>
+<g font-family="Helvetica Neue,Arial,sans-serif">
+<text x="60" y="73" font-size="20" letter-spacing="4" fill="#b8afff">FULL-STACK DEVELOPER  /  AI ENGINEER</text>
+<text x="54" y="180" font-size="100" font-weight="700" letter-spacing="-5" fill="#fafafa">Amit Dhayal</text>
+<text x="60" y="242" font-size="26" fill="#c3c9dc">B.Tech in Computer Science &amp; Engineering · 2029</text>
+</g></g></svg>
